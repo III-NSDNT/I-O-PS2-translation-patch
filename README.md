@@ -1,5 +1,7 @@
 # I-O-PS2-translation-patch
-I am not the author of the original patch for the PC version, but I wanted to be able to play the game on console. The patch was made with the help of Cloudy AI. For now, the notes and some text are still in Japanese, but I will fix that later. Tested on an emulator, but I will be able to test the final patch on the original console
+Neither I nor the AI are the authors of the original PC patch. I simply wanted to be able to play the game on my PS2, so this project is essentially an AI-assisted port of an old human-made translation by Zakamutt.
 
-The author of the original patch for the PC version is Zakamutt, all thanks to him.
+Currently, tips and some other text are still in Japanese, but I'll fix that. I've tested it in an emulator, and I'll also be able to test the final patch on original hardware.
+
+Again, the author of the original patch for the PC version is Zakamutt, all thanks to him.
 https://fuwanovel.moe/2014/03/io-english-release/
